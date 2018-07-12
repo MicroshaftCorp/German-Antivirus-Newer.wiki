@@ -1,0 +1,1 @@
+German Antivirus Is Based Under The Eclipse Public License - v 2.0
